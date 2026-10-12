@@ -1,0 +1,21 @@
+{
+  "ModId": "p3ppc.battleRewards",
+  "ModName": "Battle Rewards",
+  "ModAuthor": "scarf",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Multiplies the exp and money of won battles.",
+  "ModDll": "p3ppc.battleRewards.dll",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "x86/p3ppc.battleRewards.dll",
+  "ModR2RManagedDll64": "x64/p3ppc.battleRewards.dll",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "p3ppc.battleRewards.ReleaseMetadata.json",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [ "reloaded.sharedlib.hooks", "Reloaded.Memory.SigScan.ReloadedII" ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [ "p3p.exe" ],
+  "ProjectUrl": ""
+}
