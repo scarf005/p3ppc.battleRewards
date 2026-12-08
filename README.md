@@ -1,6 +1,17 @@
 # Battle Rewards
 
-Reloaded-II mod for Persona 3 Portable (Steam): won battles give more exp and money (three times as much by default).
+Reloaded-II mod for Persona 3 Portable (Steam). Won battles give more exp and money: three times as much by default.
+
+![Battle result screen with 15004 EXP](assets/result.webp)
+
+## Install
+
+1. Install [Reloaded-II](https://github.com/Reloaded-Project/Reloaded-II/releases/latest) and add `P3P.exe` to it.
+2. Drag the mod archive into Reloaded-II.
+3. Enable **Battle Rewards** for P3P and start the game from Reloaded-II.
+
+The mod needs the Reloaded Hooks (`reloaded.sharedlib.hooks`) and Memory SigScan (`Reloaded.Memory.SigScan.ReloadedII`)
+library mods.
 
 ## Config
 
@@ -9,13 +20,13 @@ Reloaded-II mod for Persona 3 Portable (Steam): won battles give more exp and mo
 | Exp Multiplier   | 3       | Multiplies the exp of the protagonist's Personas and party members. 1 = off. |
 | Money Multiplier | 3       | Multiplies the money. 1 = off.                                               |
 
-The game still caps a single exp gain at 65535 and money at 9,999,999.
+The game still limits one exp gain to 65535 and your money to 9,999,999.
 
 ## How it works
 
-The mod hooks the creation of the battle result screen, which only happens after a win, and multiplies the battle's
-base exp and money before the screen computes each member's gain from them. Exp Share's extra exp for inactive members
-is computed from the same base exp, so it is multiplied too.
+The mod hooks the function that builds the battle result screen. The game calls it only after a win. The mod multiplies
+the battle's base exp and money before the screen calculates the gain of each member. Exp Share gives inactive members
+exp from the same base exp, so the multiplier applies to them too.
 
 ## Build
 
